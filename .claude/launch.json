@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "zen-barefoot",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/arnabkar/Downloads/First draft/zen-barefoot",
+      "port": 5199
+    }
+  ]
+}
