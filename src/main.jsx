@@ -7,9 +7,13 @@ import './styles/sections.css'
 import './styles/product.css'
 import './styles/pages.css'
 
+// Vite injects BASE_URL ('/' in dev, '/zen-barefoot/' on GitHub Pages) —
+// the router must share the same base for deep links to resolve.
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '')
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <App />
     </BrowserRouter>
   </React.StrictMode>

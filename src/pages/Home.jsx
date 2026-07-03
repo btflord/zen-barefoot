@@ -7,6 +7,7 @@ import KairosFeature from '../sections/KairosFeature'
 import SoftGoods from '../sections/SoftGoods'
 import Sustain from '../sections/Sustain'
 import Reviews from '../sections/Reviews'
+import SharkTank from '../sections/SharkTank'
 import Story from '../sections/Story'
 import Marquee from '../components/Marquee'
 import { WaveDivider } from '../components/Svgs'
@@ -47,7 +48,10 @@ export default function Home() {
       {/* 10 — review belt */}
       <Reviews />
 
-      {/* 11 — full-bleed parallax story CTA */}
+      {/* 11 — as seen on Shark Tank India */}
+      <SharkTank />
+
+      {/* 12 — full-bleed parallax story CTA */}
       <Story />
     </main>
   )
