@@ -28,13 +28,13 @@ export default function Details() {
         </div>
 
         <div className="dt-photos rv" ref={rvPhotos}>
-          <figure className="dt-photo">
+          <figure className="dt-photo tall">
+            <img src="/img/kairos-detail.jpg" alt="Stack of Zen Kairos in black, white and sea showing the thin gum soles" loading="lazy" />
+            <figcaption>5mm gum soles — the whole stack</figcaption>
+          </figure>
+          <figure className="dt-photo wide">
             <img src="/img/origin-white-sole.png" alt="Close-up of the Zen Origin flexible sole curve" loading="lazy" />
             <figcaption>Flex point — Origin outsole</figcaption>
-          </figure>
-          <figure className="dt-photo offset">
-            <img src="/img/kairos-sole.jpg" alt="Zen Kairos gum rubber tread pattern" loading="lazy" />
-            <figcaption>Non-marking gum tread — Kairos</figcaption>
           </figure>
         </div>
       </div>

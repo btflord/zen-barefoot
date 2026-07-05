@@ -75,8 +75,6 @@ export default function Showcase() {
 
   return (
     <section className="showcase" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      <div className="sc-bgstrip" aria-hidden="true"><img src="/img/lifestyle-origin.jpg" alt="" /></div>
-
       <div className="sc-card">
         <div className="sc-top">
           <div className="sc-social" aria-label="Social links">

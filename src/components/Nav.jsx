@@ -46,6 +46,7 @@ export default function Nav() {
             <a href="/#philosophy">Philosophy</a>
             <Link to="/about">Story</Link>
             <Link to="/research">Research</Link>
+            <Link to="/returns">Returns</Link>
           </nav>
 
           <div className="nav-cta">
